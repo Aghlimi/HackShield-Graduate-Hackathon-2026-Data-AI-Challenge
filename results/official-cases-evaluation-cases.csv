@@ -1,0 +1,5 @@
+claim_id,expected_decision,predicted_decision,expected_route,predicted_route,fraud_score,expected_fraud_risk,predicted_fraud_risk,decision_ok,route_ok,citations_valid,required_citations_found,latency_ms,error_state
+CLM-SYN-001,covered,covered,automatic,automatic,0.0,low,low,True,True,True,True,279.66,
+CLM-SYN-002,undetermined,undetermined,human_review,human_review,0.18,unknown,unknown,True,True,True,True,20.63,needs_human_review
+CLM-SYN-003,undetermined,undetermined,fraud_review,fraud_review,0.933,high,high,True,True,True,True,21.22,needs_human_review
+CLM-SYN-004,not_covered,not_covered,automatic,automatic,0.12,low,low,True,True,True,True,1.48,

@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-10T14:58:28.244696Z",
+  "dataset": "official-cases",
+  "case_count": 4,
+  "metrics": {
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "fraud_risk_accuracy": 1.0,
+    "citation_validity_rate": 1.0,
+    "required_citation_recall": 1.0,
+    "automatic_rate": 0.5,
+    "human_review_rate": 0.25,
+    "fraud_review_rate": 0.25,
+    "abstention_rate": 0.5,
+    "covered_rate": 0.25,
+    "not_covered_rate": 0.25,
+    "error_handling_rate": 1.0,
+    "document_amount_extraction_recall": 1.0,
+    "image_analysis_coverage": 1.0,
+    "fraud": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "latency": {
+      "mean_ms": 80.75,
+      "p50_ms": 20.92,
+      "p95_ms": 240.89,
+      "min_ms": 1.48,
+      "max_ms": 279.66
+    },
+    "throughput_claims_per_hour_single_process": 44582.0,
+    "estimated_cost_per_claim_eur": 0.0,
+    "per_100k": {
+      "claims": 100000,
+      "automatic": 50000,
+      "automatic_pct": 50.0,
+      "human_review": 25000,
+      "human_review_pct": 25.0,
+      "fraud_review": 25000,
+      "fraud_review_pct": 25.0,
+      "covered": 25000,
+      "covered_pct": 25.0,
+      "not_covered": 25000,
+      "not_covered_pct": 25.0,
+      "undetermined": 50000,
+      "undetermined_pct": 50.0,
+      "fraud_alerts": 25000,
+      "fraud_alerts_pct": 25.0,
+      "estimated_compute_cost_eur": 0.0,
+      "single_process_compute_hours": 2.24,
+      "assumed_manual_minutes_per_claim": 20.0,
+      "assumed_hourly_cost_eur": 35.0,
+      "estimated_manual_hours_saved": 33331.1,
+      "estimated_manual_cost_saved_eur": 1166588.5
+    },
+    "case_count": 4,
+    "evidence_count_avg": 12.25,
+    "citation_count_avg": 10.75
+  },
+  "confusion_matrix": {
+    "covered": {
+      "covered": 1,
+      "not_covered": 0,
+      "undetermined": 0
+    },
+    "not_covered": {
+      "covered": 0,
+      "not_covered": 1,
+      "undetermined": 0
+    },
+    "undetermined": {
+      "covered": 0,
+      "not_covered": 0,
+      "undetermined": 2
+    }
+  },
+  "fraud_confusion_matrix": {
+    "actual_high": {
+      "predicted_high": 1,
+      "predicted_not_high": 0
+    },
+    "actual_not_high": {
+      "predicted_high": 0,
+      "predicted_not_high": 3
+    }
+  },
+  "cases": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "expected": {
+        "claim_id": "CLM-SYN-001",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ],
+        "error_state": null,
+        "notes": ""
+      },
+      "predicted_decision": "covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 279.66,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-SYN-002",
+      "expected": {
+        "claim_id": "CLM-SYN-002",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": [
+          "C-03"
+        ],
+        "error_state": null,
+        "notes": ""
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.18,
+      "predicted_fraud_risk": "unknown",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 20.63,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "expected": {
+        "claim_id": "CLM-SYN-003",
+        "coverage_decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "required_citations": [
+          "C-01",
+          "C-04"
+        ],
+        "error_state": null,
+        "notes": ""
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "fraud_review",
+      "fraud_score": 0.933,
+      "predicted_fraud_risk": "high",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 21.22,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-SYN-004",
+      "expected": {
+        "claim_id": "CLM-SYN-004",
+        "coverage_decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-02"
+        ],
+        "error_state": null,
+        "notes": ""
+      },
+      "predicted_decision": "not_covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.12,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 1.48,
+      "error_state": null
+    }
+  ],
+  "notes": [
+    "All claims, documents and images are synthetic; no real customer data is used.",
+    "The four official cases are the acceptance set; this benchmark is a separate regression/holdout split.",
+    "Cost is measured as 0 EUR because the default pipeline is local and deterministic (no paid API).",
+    "The per-100k manual-time projection assumes 20 minutes of manual triage per claim and 35 EUR/hour; it is an explicit scenario, not a measured insurer baseline.",
+    "The image baseline is a deterministic red-region segmentation with a paint guard; real photographs, repainted panels and low-contrast damage remain limitations."
+  ]
+}

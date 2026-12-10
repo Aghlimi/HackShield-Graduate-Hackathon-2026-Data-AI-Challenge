@@ -1,0 +1,13 @@
+claim_id,expected_decision,predicted_decision,expected_route,predicted_route,fraud_score,expected_fraud_risk,predicted_fraud_risk,decision_ok,route_ok,citations_valid,required_citations_found,latency_ms,error_state
+CLM-HOLD-001,covered,covered,automatic,automatic,0.0,low,low,True,True,True,True,23.79,
+CLM-HOLD-002,covered,covered,automatic,automatic,0.0,low,low,True,True,True,True,18.9,
+CLM-HOLD-003,covered,covered,automatic,automatic,0.0,low,low,True,True,True,True,19.58,
+CLM-HOLD-004,undetermined,undetermined,human_review,human_review,0.0,unknown,unknown,True,True,True,True,1.84,needs_human_review
+CLM-HOLD-005,undetermined,undetermined,human_review,human_review,0.0,unknown,unknown,True,True,True,True,21.66,needs_human_review
+CLM-HOLD-006,undetermined,undetermined,fraud_review,fraud_review,0.65,high,high,True,True,True,True,27.52,needs_human_review
+CLM-HOLD-007,undetermined,undetermined,fraud_review,fraud_review,0.7,high,high,True,True,True,True,20.82,needs_human_review
+CLM-HOLD-008,not_covered,not_covered,automatic,automatic,0.12,low,low,True,True,True,True,22.28,
+CLM-HOLD-009,not_covered,not_covered,automatic,automatic,0.12,low,low,True,True,True,True,1.5,
+CLM-HOLD-010,undetermined,undetermined,human_review,human_review,0.18,low,low,True,True,True,True,24.44,needs_human_review
+CLM-HOLD-011,undetermined,undetermined,fraud_review,fraud_review,0.65,high,high,True,True,True,True,22.45,needs_human_review
+CLM-HOLD-012,undetermined,undetermined,human_review,human_review,0.0,unknown,unknown,True,True,True,True,1.13,invalid_input

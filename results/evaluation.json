@@ -1,0 +1,626 @@
+{
+  "generated_at": "2026-12-10T14:58:30.015336Z",
+  "dataset": "eval-benchmark",
+  "case_count": 20,
+  "metrics": {
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "fraud_risk_accuracy": 1.0,
+    "citation_validity_rate": 1.0,
+    "required_citation_recall": 1.0,
+    "automatic_rate": 0.35,
+    "human_review_rate": 0.45,
+    "fraud_review_rate": 0.2,
+    "abstention_rate": 0.65,
+    "covered_rate": 0.25,
+    "not_covered_rate": 0.1,
+    "error_handling_rate": 1.0,
+    "document_amount_extraction_recall": 1.0,
+    "image_analysis_coverage": 0.938,
+    "fraud": {
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "tn": 16,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    },
+    "latency": {
+      "mean_ms": 19.04,
+      "p50_ms": 21.98,
+      "p95_ms": 28.92,
+      "min_ms": 1.19,
+      "max_ms": 53.12
+    },
+    "throughput_claims_per_hour_single_process": 189075.6,
+    "estimated_cost_per_claim_eur": 0.0,
+    "per_100k": {
+      "claims": 100000,
+      "automatic": 35000,
+      "automatic_pct": 35.0,
+      "human_review": 45000,
+      "human_review_pct": 45.0,
+      "fraud_review": 20000,
+      "fraud_review_pct": 20.0,
+      "covered": 25000,
+      "covered_pct": 25.0,
+      "not_covered": 10000,
+      "not_covered_pct": 10.0,
+      "undetermined": 65000,
+      "undetermined_pct": 65.0,
+      "fraud_alerts": 20000,
+      "fraud_alerts_pct": 20.0,
+      "estimated_compute_cost_eur": 0.0,
+      "single_process_compute_hours": 0.53,
+      "assumed_manual_minutes_per_claim": 20.0,
+      "assumed_hourly_cost_eur": 35.0,
+      "estimated_manual_hours_saved": 33332.8,
+      "estimated_manual_cost_saved_eur": 1166648.0
+    },
+    "case_count": 20,
+    "evidence_count_avg": 12.9,
+    "citation_count_avg": 11.1
+  },
+  "confusion_matrix": {
+    "covered": {
+      "covered": 5,
+      "not_covered": 0,
+      "undetermined": 0
+    },
+    "not_covered": {
+      "covered": 0,
+      "not_covered": 2,
+      "undetermined": 0
+    },
+    "undetermined": {
+      "covered": 0,
+      "not_covered": 0,
+      "undetermined": 13
+    }
+  },
+  "fraud_confusion_matrix": {
+    "actual_high": {
+      "predicted_high": 4,
+      "predicted_not_high": 0
+    },
+    "actual_not_high": {
+      "predicted_high": 0,
+      "predicted_not_high": 16
+    }
+  },
+  "cases": [
+    {
+      "claim_id": "CLM-EVAL-001",
+      "expected": {
+        "claim_id": "CLM-EVAL-001",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ],
+        "error_state": null,
+        "notes": "Clean collision, deductible applied."
+      },
+      "predicted_decision": "covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 21.0,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-002",
+      "expected": {
+        "claim_id": "CLM-EVAL-002",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ],
+        "error_state": null,
+        "notes": "Different policy/deductible, same evidence."
+      },
+      "predicted_decision": "covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 22.66,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-003",
+      "expected": {
+        "claim_id": "CLM-EVAL-003",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": [
+          "C-03"
+        ],
+        "error_state": null,
+        "notes": "Repair estimate missing; fraud risk is unknown, not low."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "unknown",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 21.53,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-004",
+      "expected": {
+        "claim_id": "CLM-EVAL-004",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": [
+          "C-03"
+        ],
+        "error_state": null,
+        "notes": "Damage image missing; fraud risk is unknown, not low."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "unknown",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 2.01,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-005",
+      "expected": {
+        "claim_id": "CLM-EVAL-005",
+        "coverage_decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "required_citations": [
+          "C-01",
+          "C-04"
+        ],
+        "error_state": null,
+        "notes": "Estimate predates incident."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "fraud_review",
+      "fraud_score": 0.65,
+      "predicted_fraud_risk": "high",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 22.05,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-006",
+      "expected": {
+        "claim_id": "CLM-EVAL-006",
+        "coverage_decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "required_citations": [
+          "C-01",
+          "C-04"
+        ],
+        "error_state": null,
+        "notes": "Declared amount 3.2x estimate."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "fraud_review",
+      "fraud_score": 0.724,
+      "predicted_fraud_risk": "high",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 23.25,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-007",
+      "expected": {
+        "claim_id": "CLM-EVAL-007",
+        "coverage_decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01"
+        ],
+        "error_state": null,
+        "notes": "Incident outside policy period."
+      },
+      "predicted_decision": "not_covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.12,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 21.9,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-008",
+      "expected": {
+        "claim_id": "CLM-EVAL-008",
+        "coverage_decision": "not_covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-02"
+        ],
+        "error_state": null,
+        "notes": "Mechanical failure excluded."
+      },
+      "predicted_decision": "not_covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.12,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 1.29,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-009",
+      "expected": {
+        "claim_id": "CLM-EVAL-009",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-03",
+          "C-01"
+        ],
+        "error_state": null,
+        "notes": "Declared damage not visible; evidence gap, not fraud."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.18,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 24.25,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-010",
+      "expected": {
+        "claim_id": "CLM-EVAL-010",
+        "coverage_decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "required_citations": [
+          "C-01",
+          "C-04"
+        ],
+        "error_state": null,
+        "notes": "Declaration date precedes incident."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "fraud_review",
+      "fraud_score": 0.65,
+      "predicted_fraud_risk": "high",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 23.03,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-011",
+      "expected": {
+        "claim_id": "CLM-EVAL-011",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": [],
+        "error_state": "invalid_input",
+        "notes": "Unsupported attachment type; no usable evidence."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "unknown",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 1.29,
+      "error_state": "invalid_input"
+    },
+    {
+      "claim_id": "CLM-EVAL-012",
+      "expected": {
+        "claim_id": "CLM-EVAL-012",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": [
+          "C-03"
+        ],
+        "error_state": "needs_human_review",
+        "notes": "Corrupt image; low-quality state surfaced."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "unknown",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 2.57,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-013",
+      "expected": {
+        "claim_id": "CLM-EVAL-013",
+        "coverage_decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_risk": "high",
+        "required_citations": [
+          "C-01",
+          "C-04"
+        ],
+        "error_state": null,
+        "notes": "Duplicate of a warehouse claim."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "fraud_review",
+      "fraud_score": 0.65,
+      "predicted_fraud_risk": "high",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 24.66,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-014",
+      "expected": {
+        "claim_id": "CLM-EVAL-014",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ],
+        "error_state": null,
+        "notes": "Policy with 750 EUR deductible."
+      },
+      "predicted_decision": "covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 22.39,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-015",
+      "expected": {
+        "claim_id": "CLM-EVAL-015",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-03"
+        ],
+        "error_state": null,
+        "notes": "Estimate dated 109 days after incident."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 27.65,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-016",
+      "expected": {
+        "claim_id": "CLM-EVAL-016",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ],
+        "error_state": null,
+        "notes": "Multi-image evidence, one damaged and two clear views."
+      },
+      "predicted_decision": "covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 53.12,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-017",
+      "expected": {
+        "claim_id": "CLM-EVAL-017",
+        "coverage_decision": "covered",
+        "route": "automatic",
+        "fraud_risk": "low",
+        "required_citations": [
+          "C-01",
+          "C-05"
+        ],
+        "error_state": null,
+        "notes": "8% amount tolerance, still covered."
+      },
+      "predicted_decision": "covered",
+      "predicted_route": "automatic",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": false,
+      "latency_ms": 23.97,
+      "error_state": null
+    },
+    {
+      "claim_id": "CLM-EVAL-018",
+      "expected": {
+        "claim_id": "CLM-EVAL-018",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "unknown",
+        "required_citations": [
+          "C-03"
+        ],
+        "error_state": null,
+        "notes": "No attachments at all; fraud risk is unknown."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "unknown",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 1.19,
+      "error_state": "needs_human_review"
+    },
+    {
+      "claim_id": "CLM-EVAL-019",
+      "expected": {
+        "claim_id": "CLM-EVAL-019",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "required_citations": [],
+        "error_state": "invalid_input",
+        "notes": "Invalid incident date."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 21.28,
+      "error_state": "invalid_input"
+    },
+    {
+      "claim_id": "CLM-EVAL-020",
+      "expected": {
+        "claim_id": "CLM-EVAL-020",
+        "coverage_decision": "undetermined",
+        "route": "human_review",
+        "fraud_risk": "low",
+        "required_citations": [],
+        "error_state": "invalid_input",
+        "notes": "Unknown policy."
+      },
+      "predicted_decision": "undetermined",
+      "predicted_route": "human_review",
+      "fraud_score": 0.0,
+      "predicted_fraud_risk": "low",
+      "correct_decision": true,
+      "correct_route": true,
+      "correct_fraud": true,
+      "required_citations_found": true,
+      "citations_valid": true,
+      "needs_human_review": true,
+      "latency_ms": 19.67,
+      "error_state": "invalid_input"
+    }
+  ],
+  "notes": [
+    "All claims, documents and images are synthetic; no real customer data is used.",
+    "The four official cases are the acceptance set; this benchmark is a separate regression/holdout split.",
+    "Cost is measured as 0 EUR because the default pipeline is local and deterministic (no paid API).",
+    "The per-100k manual-time projection assumes 20 minutes of manual triage per claim and 35 EUR/hour; it is an explicit scenario, not a measured insurer baseline.",
+    "The image baseline is a deterministic red-region segmentation with a paint guard; real photographs, repainted panels and low-contrast damage remain limitations."
+  ]
+}

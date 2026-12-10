@@ -1,0 +1,89 @@
+{
+  "name": "VeriClaim vision stress test",
+  "warning": "Synthetic stress set; it is not a measure of real-photo performance and was not used for training.",
+  "metrics": {
+    "cases": 6,
+    "accuracy": 0.5,
+    "precision": 0.5,
+    "recall": 0.333,
+    "f1": 0.4,
+    "tp": 1,
+    "tn": 2,
+    "fp": 1,
+    "fn": 2
+  },
+  "cases": [
+    {
+      "name": "white-car-localised-red-damage",
+      "description": "White car with a localized red damage patch on the door (true positive expected).",
+      "expected_damage": true,
+      "predicted_damage": true,
+      "correct": true,
+      "outcome": "correct",
+      "severity": "moderate",
+      "damage_area_pct": 1.017,
+      "paint_guard": false,
+      "method": "red-region-segmentation"
+    },
+    {
+      "name": "white-car-clear",
+      "description": "White car with no damage (true negative expected).",
+      "expected_damage": false,
+      "predicted_damage": false,
+      "correct": true,
+      "outcome": "correct",
+      "severity": "none",
+      "damage_area_pct": 0.0,
+      "paint_guard": false,
+      "method": "red-region-segmentation"
+    },
+    {
+      "name": "red-car-clear",
+      "description": "Entirely red car with no damage; the paint guard should suppress a false positive (true negative expected).",
+      "expected_damage": false,
+      "predicted_damage": false,
+      "correct": true,
+      "outcome": "correct",
+      "severity": "none",
+      "damage_area_pct": 15.548,
+      "paint_guard": true,
+      "method": "red-region-segmentation"
+    },
+    {
+      "name": "red-car-with-damage",
+      "description": "Red car with a dark dent; the paint guard may hide the damage (false negative expected).",
+      "expected_damage": true,
+      "predicted_damage": false,
+      "correct": false,
+      "outcome": "false_negative",
+      "severity": "none",
+      "damage_area_pct": 15.25,
+      "paint_guard": true,
+      "method": "red-region-segmentation"
+    },
+    {
+      "name": "white-car-grey-dent",
+      "description": "White car with a grey dent and no red pigment (false negative expected).",
+      "expected_damage": true,
+      "predicted_damage": false,
+      "correct": false,
+      "outcome": "false_negative",
+      "severity": "none",
+      "damage_area_pct": 0.0,
+      "paint_guard": false,
+      "method": "red-region-segmentation"
+    },
+    {
+      "name": "white-car-red-cone",
+      "description": "Undamaged white car with a small red traffic cone in the scene (false positive expected).",
+      "expected_damage": false,
+      "predicted_damage": true,
+      "correct": false,
+      "outcome": "false_positive",
+      "severity": "moderate",
+      "damage_area_pct": 0.737,
+      "paint_guard": false,
+      "method": "red-region-segmentation"
+    }
+  ]
+}

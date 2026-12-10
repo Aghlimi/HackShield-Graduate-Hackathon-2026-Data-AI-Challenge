@@ -1,0 +1,265 @@
+{
+  "official_acceptance": {
+    "cases": 4,
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "citation_validity_rate": 1.0,
+    "required_citation_recall": 1.0,
+    "all_cases_match": true
+  },
+  "regression_benchmark": {
+    "cases": 20,
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "fraud_risk_accuracy": 1.0,
+    "citation_validity_rate": 1.0,
+    "required_citation_recall": 1.0,
+    "automatic_rate": 0.35,
+    "human_review_rate": 0.45,
+    "fraud_review_rate": 0.2,
+    "error_handling_rate": 1.0,
+    "latency": {
+      "mean_ms": 19.04,
+      "p50_ms": 21.98,
+      "p95_ms": 28.92,
+      "min_ms": 1.19,
+      "max_ms": 53.12
+    },
+    "throughput_claims_per_hour_single_process": 189075.6
+  },
+  "holdout_benchmark": {
+    "cases": 12,
+    "decision_accuracy": 1.0,
+    "route_accuracy": 1.0,
+    "fraud_risk_accuracy": 1.0,
+    "citation_validity_rate": 1.0,
+    "required_citation_recall": 1.0,
+    "automatic_rate": 0.417,
+    "human_review_rate": 0.333,
+    "fraud_review_rate": 0.25,
+    "error_handling_rate": 1.0,
+    "latency": {
+      "mean_ms": 17.16,
+      "p50_ms": 21.24,
+      "p95_ms": 25.83,
+      "min_ms": 1.13,
+      "max_ms": 27.52
+    },
+    "throughput_claims_per_hour_single_process": 209790.2,
+    "per_100k": {
+      "claims": 100000,
+      "automatic": 41667,
+      "automatic_pct": 41.67,
+      "human_review": 33333,
+      "human_review_pct": 33.33,
+      "fraud_review": 25000,
+      "fraud_review_pct": 25.0,
+      "covered": 25000,
+      "covered_pct": 25.0,
+      "not_covered": 16667,
+      "not_covered_pct": 16.67,
+      "undetermined": 58333,
+      "undetermined_pct": 58.33,
+      "fraud_alerts": 25000,
+      "fraud_alerts_pct": 25.0,
+      "estimated_compute_cost_eur": 0.0,
+      "single_process_compute_hours": 0.48,
+      "assumed_manual_minutes_per_claim": 20.0,
+      "assumed_hourly_cost_eur": 35.0,
+      "estimated_manual_hours_saved": 33332.9,
+      "estimated_manual_cost_saved_eur": 1166651.5
+    },
+    "fraud": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 9,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "accuracy": 1.0
+    }
+  },
+  "demo": {
+    "rows": [
+      {
+        "claim_id": "CLM-SYN-001",
+        "dataset": "synthetic",
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_score": 0.0,
+        "eligible_amount_eur": 1550.0,
+        "confidence": 0.967,
+        "needs_human_review": false,
+        "clauses": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence": 14,
+        "citations": 12,
+        "latency_ms": 21.55,
+        "error_state": null
+      },
+      {
+        "claim_id": "CLM-SYN-002",
+        "dataset": "synthetic",
+        "decision": "undetermined",
+        "route": "human_review",
+        "fraud_score": 0.18,
+        "eligible_amount_eur": null,
+        "confidence": 0.55,
+        "needs_human_review": true,
+        "clauses": [
+          "C-03",
+          "C-01"
+        ],
+        "evidence": 8,
+        "citations": 9,
+        "latency_ms": 20.91,
+        "error_state": "needs_human_review"
+      },
+      {
+        "claim_id": "CLM-SYN-003",
+        "dataset": "synthetic",
+        "decision": "undetermined",
+        "route": "fraud_review",
+        "fraud_score": 0.933,
+        "eligible_amount_eur": null,
+        "confidence": 0.78,
+        "needs_human_review": true,
+        "clauses": [
+          "C-01",
+          "C-04"
+        ],
+        "evidence": 14,
+        "citations": 12,
+        "latency_ms": 25.71,
+        "error_state": "needs_human_review"
+      },
+      {
+        "claim_id": "CLM-SYN-004",
+        "dataset": "synthetic",
+        "decision": "not_covered",
+        "route": "automatic",
+        "fraud_score": 0.12,
+        "eligible_amount_eur": 0.0,
+        "confidence": 0.97,
+        "needs_human_review": false,
+        "clauses": [
+          "C-02"
+        ],
+        "evidence": 13,
+        "citations": 10,
+        "latency_ms": 1.53,
+        "error_state": null
+      },
+      {
+        "claim_id": "CLM-DEMO-001",
+        "dataset": "sample",
+        "decision": "covered",
+        "route": "automatic",
+        "fraud_score": 0.0,
+        "eligible_amount_eur": 1550.0,
+        "confidence": 0.967,
+        "needs_human_review": false,
+        "clauses": [
+          "C-01",
+          "C-05"
+        ],
+        "evidence": 16,
+        "citations": 14,
+        "latency_ms": 54.31,
+        "error_state": null
+      }
+    ]
+  },
+  "vision_stress": {
+    "name": "VeriClaim vision stress test",
+    "warning": "Synthetic stress set; it is not a measure of real-photo performance and was not used for training.",
+    "metrics": {
+      "cases": 6,
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 0.333,
+      "f1": 0.4,
+      "tp": 1,
+      "tn": 2,
+      "fp": 1,
+      "fn": 2
+    },
+    "cases": [
+      {
+        "name": "white-car-localised-red-damage",
+        "description": "White car with a localized red damage patch on the door (true positive expected).",
+        "expected_damage": true,
+        "predicted_damage": true,
+        "correct": true,
+        "outcome": "correct",
+        "severity": "moderate",
+        "damage_area_pct": 1.017,
+        "paint_guard": false,
+        "method": "red-region-segmentation"
+      },
+      {
+        "name": "white-car-clear",
+        "description": "White car with no damage (true negative expected).",
+        "expected_damage": false,
+        "predicted_damage": false,
+        "correct": true,
+        "outcome": "correct",
+        "severity": "none",
+        "damage_area_pct": 0.0,
+        "paint_guard": false,
+        "method": "red-region-segmentation"
+      },
+      {
+        "name": "red-car-clear",
+        "description": "Entirely red car with no damage; the paint guard should suppress a false positive (true negative expected).",
+        "expected_damage": false,
+        "predicted_damage": false,
+        "correct": true,
+        "outcome": "correct",
+        "severity": "none",
+        "damage_area_pct": 15.548,
+        "paint_guard": true,
+        "method": "red-region-segmentation"
+      },
+      {
+        "name": "red-car-with-damage",
+        "description": "Red car with a dark dent; the paint guard may hide the damage (false negative expected).",
+        "expected_damage": true,
+        "predicted_damage": false,
+        "correct": false,
+        "outcome": "false_negative",
+        "severity": "none",
+        "damage_area_pct": 15.25,
+        "paint_guard": true,
+        "method": "red-region-segmentation"
+      },
+      {
+        "name": "white-car-grey-dent",
+        "description": "White car with a grey dent and no red pigment (false negative expected).",
+        "expected_damage": true,
+        "predicted_damage": false,
+        "correct": false,
+        "outcome": "false_negative",
+        "severity": "none",
+        "damage_area_pct": 0.0,
+        "paint_guard": false,
+        "method": "red-region-segmentation"
+      },
+      {
+        "name": "white-car-red-cone",
+        "description": "Undamaged white car with a small red traffic cone in the scene (false positive expected).",
+        "expected_damage": false,
+        "predicted_damage": true,
+        "correct": false,
+        "outcome": "false_positive",
+        "severity": "moderate",
+        "damage_area_pct": 0.737,
+        "paint_guard": false,
+        "method": "red-region-segmentation"
+      }
+    ]
+  }
+}
