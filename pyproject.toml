@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vericlaim"
+version = "1.0.0"
+description = "Explainable, traceable multimodal automobile claim adjudication prototype"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Team L2Asatir" }]
+dependencies = [
+  "pydantic>=2.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "pypdf>=4.0",
+  "pillow>=10.0",
+  "numpy>=1.26",
+  "cairosvg>=2.7",
+  "python-multipart>=0.0.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov>=5.0",
+  "httpx2>=2.0",
+  "jsonschema>=4.20",
+  "matplotlib>=3.8",
+  "reportlab>=4.0",
+]
+
+[project.scripts]
+vericlaim = "vericlaim.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vericlaim*"]
+
+[tool.setuptools.package-data]
+vericlaim = ["dashboard/*.html", "dashboard/*.css", "dashboard/*.js"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

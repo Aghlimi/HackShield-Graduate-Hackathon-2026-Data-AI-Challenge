@@ -11,3 +11,17 @@ participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
 participants-email-list*.txt
+# Local environment and generated caches
+.venv/
+vericlaim.egg-info/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Organizer brief in the working tree (contains email text; never commit)
+/requirements.txt
+
+# Dynamic review state; generated decisions and evaluation artefacts are committed
+results/reviews.json
+results/decisions/latest.json
