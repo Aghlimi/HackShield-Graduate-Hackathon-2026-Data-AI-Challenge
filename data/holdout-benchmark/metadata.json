@@ -1,0 +1,7 @@
+{
+  "name": "VeriClaim synthetic holdout benchmark",
+  "version": "1.0",
+  "cases": 12,
+  "source": "Generated from synthetic attachments with different dates/amounts from the regression set.",
+  "purpose": "Final evaluation split, executed once after the rules were frozen."
+}

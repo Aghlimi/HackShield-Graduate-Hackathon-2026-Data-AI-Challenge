@@ -10,6 +10,9 @@
   },
   "policy": {
     "policy_id": "POL-SYN-001",
+    "product": "auto-premium",
+    "effective_from": "2026-01-01",
+    "effective_to": "2026-12-31",
     "coverage": "dommages collision",
     "deductible_eur": 300
   },

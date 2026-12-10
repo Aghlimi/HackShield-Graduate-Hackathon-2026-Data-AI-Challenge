@@ -1,5 +1,5 @@
 DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
-Reference: DEV-001
+Reference: DEV-DEMO-001
 Vehicule: modele fictif VC-01
 Zone: aile avant gauche et portiere avant gauche
 Montant total TTC: 1850 EUR

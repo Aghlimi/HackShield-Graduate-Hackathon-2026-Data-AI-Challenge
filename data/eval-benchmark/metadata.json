@@ -1,0 +1,7 @@
+{
+  "name": "VeriClaim synthetic regression benchmark",
+  "version": "1.0",
+  "cases": 20,
+  "source": "Generated from data/synthetic-dataset and data/sample-claim attachments; all data fictional.",
+  "purpose": "Regression and error-handling coverage. The four official cases remain the acceptance set."
+}

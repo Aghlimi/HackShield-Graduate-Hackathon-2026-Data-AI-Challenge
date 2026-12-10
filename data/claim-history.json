@@ -1,0 +1,23 @@
+{
+  "description": "Fictional claims-warehouse extract used only to demonstrate duplicate/reused-document signals. No real customer data.",
+  "claims": [
+    {
+      "claim_id": "CLM-SYN-001",
+      "policy_id": "POL-SYN-AUTO-001",
+      "incident_date": "2026-11-17",
+      "estimated_amount_eur": 1850,
+      "incident_type": "collision",
+      "estimate_reference": "DEV-001",
+      "status": "paid"
+    },
+    {
+      "claim_id": "CLM-SYN-003",
+      "policy_id": "POL-SYN-AUTO-003",
+      "incident_date": "2026-11-25",
+      "estimated_amount_eur": 9800,
+      "incident_type": "collision",
+      "estimate_reference": "DEV-001",
+      "status": "under_review"
+    }
+  ]
+}

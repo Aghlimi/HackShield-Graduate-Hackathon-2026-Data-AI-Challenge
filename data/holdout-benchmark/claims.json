@@ -1,0 +1,179 @@
+[
+  {
+    "claim_id": "CLM-HOLD-001",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-12",
+      "type": "collision",
+      "description": "Left side scraped in a car park."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-002",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2026-09-20",
+      "type": "collision",
+      "description": "Low-speed lateral impact."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-003",
+    "policy_id": "POL-SYN-AUTO-003",
+    "incident": {
+      "date": "2026-09-28",
+      "type": "collision",
+      "description": "Side impact while manoeuvring."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-004",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-30",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-005",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-10-02",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-006",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-11-19",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-007",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-05",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 7400,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-008",
+    "policy_id": "POL-SYN-AUTO-002",
+    "incident": {
+      "date": "2027-01-03",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-009",
+    "policy_id": "POL-SYN-AUTO-004",
+    "incident": {
+      "date": "2026-09-15",
+      "type": "mechanical_failure",
+      "description": "Gearbox failure, no collision."
+    },
+    "estimated_amount_eur": 2900,
+    "attachments": [
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-010",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-17",
+      "type": "collision",
+      "description": "Front impact."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-front-bumper.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder"
+  },
+  {
+    "claim_id": "CLM-HOLD-011",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-18",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "../sample-claim/damage-left-side.svg",
+      "../sample-claim/repair-estimate.txt"
+    ],
+    "reported_by": "policyholder",
+    "declared_at": "2026-08-30T10:00:00Z"
+  },
+  {
+    "claim_id": "CLM-HOLD-012",
+    "policy_id": "POL-SYN-AUTO-001",
+    "incident": {
+      "date": "2026-09-19",
+      "type": "collision",
+      "description": "Side impact while parking."
+    },
+    "estimated_amount_eur": 1850,
+    "attachments": [
+      "files/scan.xyz"
+    ],
+    "reported_by": "policyholder"
+  }
+]
